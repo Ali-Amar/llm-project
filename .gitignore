@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Data files (too large for git)
+data/raw/*.xlsx
+data/raw/*.json
+data/processed/
+data/synthetic/
+
+# Model weights & checkpoints
+checkpoints/
+*.bin
+*.safetensors
+*.gguf
+adapter_model/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
